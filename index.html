@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Vertexa | Premium Tech Accessories & Futuristic Gear</title>
+    <meta name="description" content="Eleva tu setup con Vertexa. Descubre accesorios de tecnología premium de alta calidad: audífonos ANC, teclados mecánicos, cargadores magnéticos y fundas de fibra de carbono.">
+    <meta name="keywords" content="tecnologia, accesorios, vertexa, audifonos, teclados, cargadores, setup, premium, geek">
+    <meta name="author" content="Vertexa Tech">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="main-header" id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo" id="brand-logo">
+                <span class="logo-accent">V</span>ERTEXA
+            </a>
+            
+            <nav class="main-nav" id="navigation">
+                <ul>
+                    <li><a href="#hero" class="nav-link active">Inicio</a></li>
+                    <li><a href="#catalog-section" class="nav-link">Productos</a></li>
+                    <li><a href="#features-section" class="nav-link">Servicios</a></li>
+                    <li><a href="#newsletter-section" class="nav-link">Contacto</a></li>
+                </ul>
+            </nav>
+            
+            <div class="nav-actions">
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="Buscar accesorios...">
+                    <button class="search-btn" aria-label="Buscar" id="search-submit">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    </button>
+                </div>
+                
+                <button class="cart-toggle-btn" id="cart-toggle" aria-label="Ver carrito">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </button>
+                
+                <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Menú">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu" id="mobile-menu-drawer">
+        <button class="mobile-menu-close" id="mobile-menu-close-btn">&times;</button>
+        <ul>
+            <li><a href="#hero" class="mobile-link">Inicio</a></li>
+            <li><a href="#catalog-section" class="mobile-link">Productos</a></li>
+            <li><a href="#features-section" class="mobile-link">Servicios</a></li>
+            <li><a href="#newsletter-section" class="mobile-link">Contacto</a></li>
+        </ul>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="badge-new">NUEVA COLECCIÓN FUTURISTA</div>
+                    <h1 class="hero-title">Equipamiento de <span class="text-glow">Próxima Generación</span> para tu Setup</h1>
+                    <p class="hero-description">En Vertexa diseñamos accesorios tecnológicos premium que combinan funcionalidad extrema, estética cyberpunk y durabilidad superior. Lleva tu productividad y gaming al siguiente nivel.</p>
+                    <div class="hero-actions">
+                        <a href="#catalog-section" class="btn btn-primary" id="hero-cta-primary">Explorar Catálogo</a>
+                        <a href="#features-section" class="btn btn-secondary" id="hero-cta-secondary">Saber Más</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-image-wrapper">
+                        <div class="hero-glow-back"></div>
+                        <img src="assets/hero.png" alt="Vertexa Tech Accessories Banner" class="hero-img" id="hero-main-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Banner Section -->
+        <section class="features-section" id="features-section">
+            <div class="container">
+                <div class="features-grid">
+                    <div class="feature-card" id="feat-shipping">
+                        <div class="feature-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+                        </div>
+                        <div class="feature-info">
+                            <h3>Envío Express Global</h3>
+                            <p>Despacho en 24h con seguimiento en vivo en todos tus pedidos.</p>
+                        </div>
+                    </div>
+                    <div class="feature-card" id="feat-quality">
+                        <div class="feature-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        </div>
+                        <div class="feature-info">
+                            <h3>Garantía de 2 Años</h3>
+                            <p>Ingeniería de alta calidad respaldada por nuestro soporte 24/7.</p>
+                        </div>
+                    </div>
+                    <div class="feature-card" id="feat-security">
+                        <div class="feature-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                        </div>
+                        <div class="feature-info">
+                            <h3>Pago 100% Seguro</h3>
+                            <p>Encriptación SSL bancaria y pasarelas de pago certificadas.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Catalog Section -->
+        <section class="catalog-section" id="catalog-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Nuestra Colección</h2>
+                    <p class="section-subtitle">Selección exclusiva de hardware y accesorios diseñados para entusiastas.</p>
+                </div>
+                
+                <!-- Category Tabs -->
+                <div class="category-tabs" id="category-filters">
+                    <button class="tab-btn active" data-category="all" id="filter-all">Todos</button>
+                    <button class="tab-btn" data-category="audio" id="filter-audio">Audio</button>
+                    <button class="tab-btn" data-category="keyboards" id="filter-keyboards">Teclados</button>
+                    <button class="tab-btn" data-category="chargers" id="filter-chargers">Cargadores</button>
+                    <button class="tab-btn" data-category="cases" id="filter-cases">Fundas</button>
+                </div>
+                
+                <!-- Products Grid -->
+                <div class="products-grid" id="products-container">
+                    <!-- Products will be generated dynamically by JavaScript -->
+                    <div class="grid-loader">Cargando catálogo tecnológico...</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Subscription Section -->
+        <section class="newsletter-section" id="newsletter-section">
+            <div class="container">
+                <div class="newsletter-box">
+                    <div class="newsletter-content">
+                        <h2>Únete al Club Vertexa</h2>
+                        <p>Suscríbete para recibir un 10% de descuento en tu primera compra, actualizaciones exclusivas de productos y preventas de lanzamientos de edición limitada.</p>
+                    </div>
+                    <form class="newsletter-form" id="subscribe-form">
+                        <div class="input-group">
+                            <input type="email" id="subscriber-email" placeholder="Ingresa tu correo electrónico" required>
+                            <button type="submit" class="btn btn-primary" id="subscribe-btn">Suscribirse</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand-column">
+                <a href="#" class="logo footer-logo"><span class="logo-accent">V</span>ERTEXA</a>
+                <p class="footer-about">Diseñando la estética del futuro tecnológico. Fabricantes de complementos y periféricos premium para potenciar tu experiencia diaria.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Twitter">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="YouTube">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-links-column">
+                <h4>Productos</h4>
+                <ul>
+                    <li><a href="#catalog-section">Audífonos Pro</a></li>
+                    <li><a href="#catalog-section">Teclados Mecánicos</a></li>
+                    <li><a href="#catalog-section">Cargadores Inalámbricos</a></li>
+                    <li><a href="#catalog-section">Fundas Kevlar</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links-column">
+                <h4>Soporte</h4>
+                <ul>
+                    <li><a href="#">Centro de Ayuda</a></li>
+                    <li><a href="#">Políticas de Envío</a></li>
+                    <li><a href="#">Cambios y Devoluciones</a></li>
+                    <li><a href="#">Contacto Técnico</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links-column">
+                <h4>Compañía</h4>
+                <ul>
+                    <li><a href="#">Sobre Vertexa</a></li>
+                    <li><a href="#">Sustentabilidad</a></li>
+                    <li><a href="#">Afiliados</a></li>
+                    <li><a href="#">Prensa</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Vertexa Tech. Todos los derechos reservados. Diseñado para setups del futuro.</p>
+            <div class="footer-legal">
+                <a href="#">Términos y Condiciones</a>
+                <a href="#">Política de Privacidad</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Drawer (Slide-out panel) -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h2>Tu Carrito</h2>
+            <button class="cart-close-btn" id="cart-close" aria-label="Cerrar carrito">&times;</button>
+        </div>
+        
+        <div class="cart-body" id="cart-items-container">
+            <!-- Dynamic Cart Items -->
+            <div class="empty-cart-message">
+                <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                <p>Tu carrito está vacío</p>
+                <a href="#catalog-section" class="btn btn-secondary btn-sm" id="cart-empty-shop-btn">Explorar Tienda</a>
+            </div>
+        </div>
+        
+        <div class="cart-footer" id="cart-totals-section">
+            <div class="cart-summary-row">
+                <span>Subtotal</span>
+                <span id="cart-subtotal">$0.00</span>
+            </div>
+            <div class="cart-summary-row">
+                <span>Envío</span>
+                <span id="cart-shipping">Gratis</span>
+            </div>
+            <hr class="cart-divider">
+            <div class="cart-summary-row total-row">
+                <span>Total</span>
+                <span id="cart-total">$0.00</span>
+            </div>
+            <button class="btn btn-primary btn-block" id="checkout-btn">Proceder al Pago</button>
+        </div>
+    </div>
+
+    <!-- Product Details Modal -->
+    <div class="modal-overlay" id="details-modal">
+        <div class="modal-container">
+            <button class="modal-close" id="details-close" aria-label="Cerrar modal">&times;</button>
+            <div class="modal-grid" id="details-modal-content">
+                <!-- Details generated dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal (Multi-step wizard) -->
+    <div class="modal-overlay" id="checkout-modal">
+        <div class="modal-container checkout-container">
+            <button class="modal-close" id="checkout-close" aria-label="Cerrar modal">&times;</button>
+            
+            <div class="checkout-steps">
+                <div class="step-indicator active" id="step-ind-1">
+                    <span class="step-num">1</span>
+                    <span class="step-label">Envío</span>
+                </div>
+                <div class="step-line"></div>
+                <div class="step-indicator" id="step-ind-2">
+                    <span class="step-num">2</span>
+                    <span class="step-label">Pago</span>
+                </div>
+                <div class="step-line"></div>
+                <div class="step-indicator" id="step-ind-3">
+                    <span class="step-num">3</span>
+                    <span class="step-label">Éxito</span>
+                </div>
+            </div>
+            
+            <!-- Step 1: Shipping Details -->
+            <form id="shipping-form" class="checkout-step-content active">
+                <h2>Detalles de Envío</h2>
+                <p class="step-intro">Por favor, ingresa los datos correspondientes para realizar la entrega de tu pedido.</p>
+                <div class="form-grid">
+                    <div class="form-group full-width">
+                        <label for="shipping-name">Nombre Completo *</label>
+                        <input type="text" id="shipping-name" required placeholder="Juan Pérez">
+                    </div>
+                    <div class="form-group">
+                        <label for="shipping-email">Correo Electrónico *</label>
+                        <input type="email" id="shipping-email" required placeholder="juan@gmail.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="shipping-phone">Teléfono de Contacto *</label>
+                        <input type="tel" id="shipping-phone" required placeholder="+56 9 1234 5678">
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="shipping-address">Dirección de Entrega *</label>
+                        <input type="text" id="shipping-address" required placeholder="Av. Providencia 1245, Apt 42">
+                    </div>
+                    <div class="form-group">
+                        <label for="shipping-city">Ciudad *</label>
+                        <input type="text" id="shipping-city" required placeholder="Santiago">
+                    </div>
+                    <div class="form-group">
+                        <label for="shipping-zip">Código Postal</label>
+                        <input type="text" id="shipping-zip" placeholder="7500000">
+                    </div>
+                </div>
+                
+                <div class="checkout-actions">
+                    <button type="button" class="btn btn-secondary" id="checkout-cancel-1">Cancelar</button>
+                    <button type="submit" class="btn btn-primary" id="shipping-submit">Continuar al Pago</button>
+                </div>
+            </form>
+
+            <!-- Step 2: Payment Details -->
+            <form id="payment-form" class="checkout-step-content">
+                <h2>Detalles de Pago</h2>
+                <p class="step-intro">Simulador de pago seguro con encriptación. Introduce cualquier tarjeta simulada.</p>
+                <div class="form-grid">
+                    <div class="form-group full-width">
+                        <label for="card-name">Nombre en la Tarjeta *</label>
+                        <input type="text" id="card-name" required placeholder="JUAN PEREZ">
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="card-number">Número de Tarjeta *</label>
+                        <input type="text" id="card-number" required placeholder="4111 2222 3333 4444" maxlength="19">
+                    </div>
+                    <div class="form-group">
+                        <label for="card-expiry">Fecha de Vencimiento *</label>
+                        <input type="text" id="card-expiry" required placeholder="MM/AA" maxlength="5">
+                    </div>
+                    <div class="form-group">
+                        <label for="card-cvv">Código CVV *</label>
+                        <input type="password" id="card-cvv" required placeholder="***" maxlength="4">
+                    </div>
+                </div>
+                
+                <div class="checkout-actions">
+                    <button type="button" class="btn btn-secondary" id="payment-back">Atrás</button>
+                    <button type="submit" class="btn btn-primary" id="payment-submit">Pagar Ahora</button>
+                </div>
+            </form>
+
+            <!-- Step 3: Success Screen -->
+            <div id="checkout-success" class="checkout-step-content success-step text-center">
+                <div class="success-icon-wrapper">
+                    <svg class="checkmark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52">
+                        <circle class="checkmark__circle" cx="26" cy="26" r="25" fill="none"/>
+                        <path class="checkmark__check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8"/>
+                    </svg>
+                </div>
+                <h2>¡Pedido Confirmado!</h2>
+                <p>Muchas gracias por tu compra en Vertexa. Hemos enviado un correo con el recibo de tu pedido y los detalles de seguimiento de tu despacho.</p>
+                <div class="order-summary-box">
+                    <p>ID del Pedido: <strong id="success-order-id">#VTX-982341</strong></p>
+                    <p>Total Pagado: <strong id="success-order-total">$0.00</strong></p>
+                </div>
+                <button type="button" class="btn btn-primary" id="success-close-btn">Volver a la Tienda</button>
+            </div>
+            
+        </div>
+    </div>
+
+    <!-- Notification Toast Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- Custom Script -->
+    <script src="app.js"></script>
+</body>
+</html>
